@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.\\flip-clock.exe)",
+      "Bash(add-type *)",
+      "Bash($screen *)",
+      "Bash($bitmap *)",
+      "Bash($graphics *)",
+      "Bash($bitmap)",
+      "Bash($graphics.copyfromscreen)",
+      "Bash($bitmap.save)",
+      "Bash($graphics.dispose)",
+      "Bash($bitmap.dispose)",
+      "Bash(write-host *)"
+    ]
+  },
+  "$version": 3
+}
